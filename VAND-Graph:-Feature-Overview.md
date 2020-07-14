@@ -32,4 +32,4 @@
     * Reusable and Modularised OOP Javascript
     * Non-blocking simulation computation in HTML5 Web Worker
 
-[Go to Frontend Interaction!](https://github.com/PMeschenmoser/Visual-Analyzer-for-News-Dependencies/wiki/VAND Graph: Frontend-Interaction)
+[Go to Frontend Interaction!](https://github.com/PMeschenmoser/Visual-Analyzer-for-News-Dependencies/wiki/VAND-Graph%3A-Frontend-Interaction)
