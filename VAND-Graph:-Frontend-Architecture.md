@@ -1,0 +1,1 @@
+<a href="http://i.imgur.com/Mzj7jma.jpg" target="_blank"><img src="http://i.imgur.com/Mzj7jma.jpg"></a>
